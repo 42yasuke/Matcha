@@ -35,6 +35,8 @@ Application de rencontre permettant aux utilisateurs de créer un profil, liker 
 
 ## 👥 Auteur
 
+Brighton Joves ([@BrightonJ](https://github.com/BrightonJ))
+José Ralph ([@42yasuke](https://github.com/42yasuke))
 Projet réalisé dans le cadre du cursus 42.
 
 ## 📄 Licence
